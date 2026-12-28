@@ -1,27 +1,9 @@
-## Hi there 👋
-
-<!--
-**jamesjass23/jamesjass23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-
 <h1 align="center">Hi 👋, I'm James Jassie</h1>
 <h3 align="center">A devoted GCSE computer science student who is looking to make a change in the future. :)</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=jamesjass23&label=Profile%20views&color=0e75b6&style=flat" alt="jamesjass23" /> </p>
 
-- 🔭 I’m currently working on [The Christmas Crisis]((Private Github Repo))
+- 🔭 I’m currently working on The Christmas Crisis which is currently unavailable to the public.
 
 - 🌱 I’m currently learning **Computer Science GCSE (and python, HTML and CSS)**
 
