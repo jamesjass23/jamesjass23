@@ -1,8 +1,6 @@
 <h1 align="center">Hi 👋, I'm James Jassie</h1>
 <h3 align="center">A devoted GCSE computer science student who is looking to make a change in the future. :)</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=jamesjass23&label=Profile%20views&color=0e75b6&style=flat" alt="jamesjass23" /> </p>
-
 - 🔭 I’m currently working on The Christmas Crisis which is currently unavailable to the public.
 
 - 🌱 I’m currently learning **Computer Science GCSE (and python, HTML and CSS)**
