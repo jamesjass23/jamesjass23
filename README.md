@@ -5,7 +5,7 @@
 
 - 🌱 I’m currently learning **Computer Science GCSE (and python, HTML and CSS)**
 
--😄 Pronouns: He/Him  |  Leave/Me/Alone
+- 😄 Pronouns: He/Him  |  Leave/Me/Alone
 
 - ⚡ Fun fact **I started learning to code in Year 7 UK.**
 
