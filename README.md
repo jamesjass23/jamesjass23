@@ -1,7 +1,4 @@
 <h1 align="center">Hi 👋, I'm James Jassie</h1>
-
----
-
 <h3 align="center">A devoted GCSE computer science student who is looking to make a change in the future. :)</h3>
 
 - 🔭 I’m currently working on The Christmas Crisis which is currently unavailable to the public.
